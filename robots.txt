@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+# Обмеження сканування для сторінок, які не мають потрапляти в індекс
+Disallow: /temp/
+Disallow: /private-scripts/
+
+# Вказуємо шлях до нашої карти сайту.
+Sitemap: https://vollik-creator.github.io/my-site/sitemap.xml
